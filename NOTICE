@@ -1,0 +1,7 @@
+This extension includes Lua language configuration and Tree-sitter query files
+derived from the Zed Lua extension:
+
+  https://github.com/zed-extensions/lua
+
+Copyright 2022-2024 Zed Industries, Inc.
+Licensed under the Apache License, Version 2.0.
